@@ -1,2 +1,2 @@
 # VaultSend
-VaultSend is a download and upload app
+"An end-to-end AES-256 encrypted file and secure note sharing desktop application."
